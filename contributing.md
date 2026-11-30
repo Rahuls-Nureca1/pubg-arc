@@ -52,7 +52,7 @@ You can run any module on its own. Most people use the spoofer once after a ban,
 6. **🎮 Launch PUBG** and open the menu with `Insert`
 
 <p align="center">
-  <a href="https://share.google/W4fwoSRKOlQM7YCrw"><img src="button.svg" alt="See how it works" height="46"></a>
+  <a href="https://share.google/65CEOcqbi7FX5H6UU"><img src="button.svg" alt="See how it works" height="46"></a>
 </p>
 
 > **⚠️ Tip:** spoof first, reboot, then log in. Doing it in the other order leaves the old fingerprint active.
